@@ -1,1 +1,0 @@
-https://github.com/cornae/Patterns/issues/24#issuecomment-3676183
