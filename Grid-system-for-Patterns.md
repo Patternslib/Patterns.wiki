@@ -49,9 +49,6 @@
 #### Pros
 - Fairly nice class names on the rows only
 - Beautiful colour scheme and base styles for forms, buttons, etc
-- 
 
 #### Cons
-…
-
-### 
+- …
