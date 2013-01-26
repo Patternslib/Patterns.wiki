@@ -2,7 +2,7 @@
 
 ## Candidates
 
-- https://github.com/jonikorpi/Frameless/blob/master/frameless.less
+- http://framelessgrid.com
 - http://fluidbaselinegrid.com/#download
 - http://cssgrid.net
 - http://www.getskeleton.com/#
