@@ -16,8 +16,6 @@
 …
 
 ### Fluid baseline grid
-
-### Frameless
 #### Pros
 …
 
@@ -31,9 +29,14 @@
 #### Cons
 …
 
-### 320 And up
-
 ### Skeleton
+#### Pros
+…
+
+#### Cons
+…
+
+### 320 And up
 #### Pros
 …
 
