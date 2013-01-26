@@ -3,9 +3,9 @@
 ## Candidates shortlist
 
 - http://framelessgrid.com
-- http://fluidbaselinegrid.com/#download
+- http://fluidbaselinegrid.com
 - http://cssgrid.net
-- http://www.getskeleton.com/#
+- http://www.getskeleton.com
 - http://stuffandnonsense.co.uk/projects/320andup/
 
 ### Frameless
