@@ -1,6 +1,6 @@
 # Grid system selection
 
-## Candidates
+## Candidates shortlist
 
 - http://framelessgrid.com
 - http://fluidbaselinegrid.com/#download
