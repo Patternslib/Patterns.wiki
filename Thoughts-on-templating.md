@@ -1,5 +1,3 @@
-# Thoughts on templating
-
 ## Goals
 
 - Output of the design process can be reused in the development process
