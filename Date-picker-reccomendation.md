@@ -15,6 +15,7 @@ The following markup will allow for a colour picker upon click on the input fiel
 ## Developer notes
 
 - Uses `<input type="date" />`
+- Is only triggered by `class="pat-date-picker"` on an input field of `type="date"` or `type="text"`
 - Should not trigger for (mobile) browsers that have a native solution (Use [Yepnope](http://yepnopejs.com)?)
 - …
 
