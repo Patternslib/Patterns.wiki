@@ -8,7 +8,7 @@ A colour picker lets the user choose a colour in a visual manner. The colour can
 
 The following markup will allow for a date picker upon click on the input field:
 
-    <input type="date" class="pat-colour-picker" />
+    <input type="color" class="pat-colour-picker" />
     
 The background colour of the input field changes along with the selected colour. 
 
