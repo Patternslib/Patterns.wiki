@@ -21,4 +21,5 @@ The input field is populated with a hex value as a colour is selected with the c
 ### Existing polyfills
 - https://github.com/zoltan-dulac/html5Forms.js
 - Spectrum http://bgrins.github.io/spectrum/
+- Webforms2 https://github.com/westonruter/webforms2
 - …?
