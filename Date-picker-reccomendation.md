@@ -10,8 +10,6 @@ The following markup will allow for a colour picker upon click on the input fiel
 
     <input type="color" class="pat-date-picker" />
 
-…
-
 ## Developer notes
 
 - Uses `<input type="date" />`
