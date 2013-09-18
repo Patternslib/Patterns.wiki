@@ -9,8 +9,10 @@ A colour picker lets the user choose a colour in a visual manner. The colour can
 The following markup will allow for a date picker upon click on the input field:
 
     <input type="date" class="pat-colour-picker" />
+    
+The background colour of the input field changes along with the selected colour. 
 
-…
+The input field is populated with a hex value as a colour is selected with the colour picker. The background colour of the input field is also updated if the user enters a valid hex value manually upon each key press.
 
 ## Developer notes
 
@@ -18,4 +20,5 @@ The following markup will allow for a date picker upon click on the input field:
 
 ### Existing polyfills
 - https://github.com/zoltan-dulac/html5Forms.js
+- Spectrum http://bgrins.github.io/spectrum/
 - …?
