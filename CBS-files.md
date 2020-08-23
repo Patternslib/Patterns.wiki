@@ -49,3 +49,32 @@ And the behaviour would be declared in the CBS file as follows:
 ```
 
 Notice that with the `#portal` in the example, a different behaviour — such as a different injection target — could be configured for the same component when it lives in a different context. This way both the designer and the developer require less conditions in their code to let component's behaviour differ in various context.
+
+## Nice to haves
+
+### Cascading behaviour
+
+For instance being able to assign basic behaviour to an A tag.
+
+```css
+a {
+  @pattern inject {
+    history: record;
+  }
+}
+```
+
+And enrich for more specific tags: 
+
+```css
+a.internal-document {
+  @pattern inject {
+    source: #document-area;
+    target: #document-area;
+  }
+}
+```
+
+### Override CBS file declaration with inline declarations
+
+It would be nice if inline (`data-pat-something`) declaration would take preference over ones declared under a matching selector in the CBS file. Ideally on the property level, but even if any inline declaration would reset and override the entire declaration for that matching element in the CBS file. 
