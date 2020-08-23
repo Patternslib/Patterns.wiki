@@ -40,7 +40,7 @@ And the behaviour would be declared in the CBS file as follows:
     target: #app-space;
   }
 
-  @pattern switch {`
+  @pattern switch {
     selector: #app-space;
     remove: state-off;
     add: state-on;
