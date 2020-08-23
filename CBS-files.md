@@ -52,6 +52,8 @@ Notice that with the `#portal` in the example, a different behaviour — such as
 
 ## Nice to haves
 
+Things that are absolutely not necessary for a first version of the standard, but that could be nice for future iterations.
+
 ### Cascading behaviour
 
 For instance being able to assign basic behaviour to an A tag.
