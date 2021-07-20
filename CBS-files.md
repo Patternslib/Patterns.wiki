@@ -3,7 +3,9 @@ CBS (Cascading Behaviour Sheet) file make creating prototypes, transfer to devel
 Patterns will look for a linked CBS file in the head section of the HTML file and parse it.
 
 ```html
-<script type="text/behavioursheet" href="/assets/script/all.cbs"></script>
+<script 
+    type="text/behavioursheet" 
+    href="/assets/script/all.cbs"></script>
 ```
 
 > The syntax above is up for discussion.
