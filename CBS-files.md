@@ -15,20 +15,24 @@ Patterns will look for a linked CBS file in the head section of the HTML file an
 Consider the following Pattern declaration:
 
 ```html
-<div id="portal">
-    <a href="document.html"
-       class="pat-inject pat-switch document-preview"
-       data-pat-inject="history: record; source: #app-space; target: #app-space;"
-       data-pat-switch="selector: #app-space; remove: state-off; add: state-on;">Document</a>
+<div 
+    id="portal">
+    <a 
+        href="document.html"
+        class="pat-inject pat-switch document-preview"
+        data-pat-inject="history: record; source: #app-space; target: #app-space;"
+        data-pat-switch="selector: #app-space; remove: state-off; add: state-on;">Document</a>
 </div>
 ```
 
 With a CBS file attached, instead the HTML could be reduced to:
 
 ```html
-<div id="portal">
-    <a href="document.html"
-       class="document-preview">Document</a>
+<div 
+    id="portal">
+    <a 
+        href="document.html"
+        class="document-preview">Document</a>
 </div>
 ```
 
