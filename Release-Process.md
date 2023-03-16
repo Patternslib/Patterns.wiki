@@ -1,6 +1,9 @@
-URL: https://github.com/Patternslib/Patterns/wiki/Release-Process/_edit
+URL: https://github.com/Patternslib/Patterns/wiki/Release-Process
+
 Defined in: https://github.com/Patternslib/Patterns/issues/1090
+
 Obsoletes: https://github.com/Patternslib/Patterns/issues/1012
+
 
 ## Better Patternslib Release Handling
 
